@@ -15,7 +15,7 @@ export async function createItem(formData: FormData) {
   // const delay = Math.random() * 2500 + 500
   // await new Promise((resolve) => setTimeout(resolve, delay))
 
-  addItem({ name, description })
+  await addItem({ name, description })
 
   revalidatePath("/")
 }

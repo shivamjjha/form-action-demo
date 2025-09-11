@@ -34,7 +34,7 @@ async function ItemsList() {
             <li key={item.id} className="border p-3 rounded">
               <h3 className="font-medium">{item.name}</h3>
               <p className="text-sm text-gray-600">{item.description}</p>
-              <p className="text-xs text-gray-400">Added {item.createdAt.toLocaleDateString()}</p>
+              <p className="text-xs text-gray-400">Added {item.createdAt ? new Date(item.createdAt).toLocaleDateString() : ""}</p>
             </li>
           ))}
         </ul>
